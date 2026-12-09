@@ -188,12 +188,14 @@ https://live-antennasud.cdn.netrw.it/antennasud/hls/ccr/extra/master.m3u8
 https://live-antennasud.cdn.netrw.it/antennasud/hls/ccr/antennasud/master.m3u8
 #EXTINF:-1 tvg-id="Tele Norba" tvg-chno="109" tvg-logo="https://cdn.telenorba.it/static/2023/01/cropped-norbaonline-favicon-192x192.png" tvg-name="Tele Norba" group-title="REGIONALE",Telenorba
 https://live-telenorba.cdn.netrw.it/telenorba/hls/ccr/telenorba/master.m3u8
+#EXTINF:0 tvg-logo="https://cdn.telenorba.it/static/2025/10/testata_vector-telenorba-blu-2048x500.png" group-title="REGIONALE",Telenorba
+https://live-telenorba.cdn.netrw.it/telenorba/hls/ccr/telenorba/master.m3u8?start=now-1h&end=now
 #EXTINF:-1 tvg-id="Tele Norba" tvg-chno="112" tvg-logo="https://github.com/ZapprTV/channels/blob/main/logos/it/tgnorba24.svg" group-title="REGIONALE",TG Norba 24
-https://live-telenorba.cdn.netrw.it/telenorba/hls/ccr/tgnorba/master.m3u8?start=now-2h&end=now
+https://live-telenorba.cdn.netrw.it/telenorba/hls/ccr/tgnorba/master.m3u8?start=now-1h&end=now
 #EXTINF:-1 tvg-name="Radio Norba Tv" tvg-chno="113" tvg-logo="https://i.imgur.com/qftBPM9.png" tvg-id="RadionorbaTV.it" group-title="REGIONALE",Radio Norba Tv
 https://router.xdevel.com/video0s975885-462/stream/playlist_dvr.m3u8
 #EXTINF:-1 tvg-name="Telerama" tvg-chno="115" tvg-logo="https://i.imgur.com/enfqUlI.jpg" group-title="REGIONALE",Telerama
-https://58d921499d3d3.streamlock.net/TeleRama/livestream/playlist.m3u8
+https://59d7d6f47d7fc.streamlock.net/telemajg/telemajg/playlist.m3u8
 #EXTINF:-1 tvg-name="Studio 100" tvg-chno="116" tvg-logo="https://www.tvdream.net/img/studio100.png" group-title="REGIONALE",Studio 100
 https://cdn16.streamshow.it/cloud-studio100/studio100/manifest.mpd
 #EXTINF:-1 tvg-name="Padre Pio Tv" tvg-chno="145" tvg-logo="https://i.imgur.com/7ajxEPH.png" group-title="DTT",Padre Pio Tv

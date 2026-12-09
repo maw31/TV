@@ -152,6 +152,8 @@ https://tgrpuglia-live.akamaized.net/hls/live/2025570/tgrpuglia/tgrpuglia/playli
 #EXTINF:-1 tvg-chno="816" tvg-name="Rai 3 TGR Abruzzo" tvg-logo="https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/816-rai3tgrabruzzo.png" group-title="REGIONALE", Rai 3 TGR Abruzzo
 #EXTVLCOPT:http-user-agent=HbbTV/1.7.1
 https://tgrabruzzo-live.akamaized.net/hls/live/2025558/tgrabruzzo/tgrabruzzo/playlist.m3u8
+#EXTINF:-1 tvg-id="ComedyCentral.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" group-title="DTT",Comedy Central (Italy) (720p)
+http://team-tv.co:81/comedy/index.m3u8
 #EXTINF:-1 tvg-name="RSI LA 1 HD" tvg-logo="http://netflix.oldadventure.org:23000/images/9b04ad226ed455d5d77e4af6c99d2f81.png" group-title="DTT",RSI LA 1 HD
 http://team-tv.co:81/rsi1/index.m3u8
 #EXTINF:-1 tvg-name="RSI LA 2 HD" tvg-logo="http://netflix.oldadventure.org:23000/images/33e3a681ab24f9861554f440e240e55e.png" group-title="DTT",RSI LA 2 HD

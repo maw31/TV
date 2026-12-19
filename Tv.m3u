@@ -385,6 +385,10 @@ http://92.247.25.42:11174/
 http://tpjgkqnu.vexiumis.top/iptv/ZFMBTT94BTSVQMFVDASEV6XS/7304/index.m3u8
 #EXTINF:-1 tvg-logo="http://turbotv.tv/logo/polsat-sport-premium-2-pl.png" group-title="UEFA",Polsat Sport Premium 2 HD PL
 http://tpjgkqnu.vexiumis.top/iptv/ZFMBTT94BTSVQMFVDASEV6XS/7305/index.m3u8
+#EXTINF:-1 tvg-logo="https://freeshot.live/upload/source/DAZN-logo.png" group-title="UEFA", DAZN 1 France
+http://edge01.cdn.omxx.net/live/fr/fr/unit/dazn_1/index.m3u8
+#EXTINF:-1 tvg-logo="https://freeshot.live/upload/source/DAZN-logo.png" group-title="UEFA", DAZN 2 France
+http://edge01.cdn.omxx.net/live/fr/fr/unit/dazn_2/index.m3u8
 #EXTINF:-1 tvg-name="Tring Sport 1 AL" tvg-logo="https://freeshot.live/upload/source/Tring-Sport-1-AL-logo.png" group-title="SERIE A",Tring Sport 1 AL
 http://tpjgkqnu.vexiumis.top/iptv/ZFMBTT94BTSVQMFVDASEV6XS/31563/index.m3u8
 #EXTINF:-1 tvg-name="Tring Sport 2 AL" tvg-logo="https://freeshot.live/upload/source/Tring-Sport-2-AL-logo.png" group-title="SERIE A",Tring Sport 2 AL
@@ -507,16 +511,28 @@ http://tpjgkqnu.vexiumis.top/iptv/ZFMBTT94BTSVQMFVDASEV6XS/31957/index.m3u8
 http://tpjgkqnu.vexiumis.top/iptv/ZFMBTT94BTSVQMFVDASEV6XS/31958/index.m3u8
 #EXTINF:-1 tvg-name="DAZN 6 PT" tvg-logo="https://freeshot.live/upload/source/DAZN-logo.png" group-title="UEFA", Dazn 6 POR
 http://tpjgkqnu.vexiumis.top/iptv/ZFMBTT94BTSVQMFVDASEV6XS/2536/index.m3u8
-#EXTINF:-1 tvg-logo="https://epg.pw/media/images/channel/2022/05/06/large/20220506174121279237_85.png" group-title="SERIE A" , SPORT TV 1 POR
+#EXTINF:-1 tvg-logo="https://epg.pw/media/images/channel/2022/05/06/large/20220506174121279237_85.png" group-title="SERIE A", SPORT TV 1 POR
 http://tpjgkqnu.vexiumis.top/iptv/ZFMBTT94BTSVQMFVDASEV6XS/2525/index.m3u8
-#EXTINF:-1 tvg-logo="https://epg.pw/media/images/channel/2022/05/06/large/20220506173806585584_23.png" group-title="SERIE A" , SPORT TV 2 POR
+#EXTINF:-1 tvg-logo="https://epg.pw/media/images/channel/2022/05/06/large/20220506173806585584_23.png" group-title="SERIE A", SPORT TV 2 POR
 http://tpjgkqnu.vexiumis.top/iptv/ZFMBTT94BTSVQMFVDASEV6XS/2526/index.m3u8
-#EXTINF:-1 tvg-logo="https://imgur.com/QuDzhTi.png" group-title="SERIE A" , SPORT TV 3 POR
+#EXTINF:-1 tvg-logo="https://imgur.com/QuDzhTi.png" group-title="SERIE A", SPORT TV 3 POR
 http://tpjgkqnu.vexiumis.top/iptv/ZFMBTT94BTSVQMFVDASEV6XS/2527/index.m3u8
-#EXTINF:-1 tvg-logo="https://epg.pw/media/images/channel/2022/05/06/large/20220506174832271533_58.png" group-title="SERIE A" , SPORT TV 4 POR
+#EXTINF:-1 tvg-logo="https://epg.pw/media/images/channel/2022/05/06/large/20220506174832271533_58.png" group-title="SERIE A", SPORT TV 4 POR
 http://tpjgkqnu.vexiumis.top/iptv/ZFMBTT94BTSVQMFVDASEV6XS/2528/index.m3u8
-#EXTINF:-1 tvg-logo="https://imgur.com/tS7t12k.png" group-title="SERIE A" , SPORT TV 5 POR
+#EXTINF:-1 tvg-logo="https://imgur.com/tS7t12k.png" group-title="SERIE A", SPORT TV 5 POR
 http://tpjgkqnu.vexiumis.top/iptv/ZFMBTT94BTSVQMFVDASEV6XS/2529/index.m3u8
+#EXTINF:-1 tvg-logo="https://epg.pw/media/images/channel/2022/05/06/large/20220506174121279237_85.png" group-title="SERIE A", Sport TV 1
+http://dns.explouddev.com/live/992005733/61992005733/111995.m3u8
+#EXTINF:-1 tvg-logo="https://epg.pw/media/images/channel/2022/05/06/large/20220506173806585584_23.png" group-title="SERIE A", Sport TV 2
+http://dns.explouddev.com/live/992005733/61992005733/111998.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/QuDzhTi.png" group-title="SERIE A", Sport TV 3
+http://dns.explouddev.com/live/992005733/61992005733/112000.m3u8
+#EXTINF:-1 tvg-logo="https://epg.pw/media/images/channel/2022/05/06/large/20220506174832271533_58.pn" group-title="SERIE A", Sport TV 4
+http://dns.explouddev.com/live/992005733/61992005733/112002.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/tS7t12k.png" group-title="SERIE A", Sport TV 5
+http://dns.explouddev.com/live/992005733/61992005733/112004.m3u8
+#EXTINF:-1 tvg-logo="https://www.mxgp.com/sites/default/files/news/image/Sport%20TV%20MXGP_0.png" group-title="SERIE A", Sport TV 6
+http://dns.explouddev.com/live/992005733/61992005733/112006.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/zlJK7ca.png" group-title="SERIE A",Setanta Sports 1 Eurasia (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://stream.mcquack.net/234/index.m3u8

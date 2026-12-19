@@ -161,6 +161,10 @@ http://team-tv.co:81/comedy/index.m3u8
 http://team-tv.co:81/rsi1/index.m3u8
 #EXTINF:-1 tvg-name="RSI LA 2 HD" tvg-logo="http://netflix.oldadventure.org:23000/images/33e3a681ab24f9861554f440e240e55e.png" group-title="DTT",RSI LA 2 HD
 http://team-tv.co:81/rsi2/index.m3u8
+#EXTINF:-1 tvg-name="RSI LA 1 HD" tvg-logo="http://netflix.oldadventure.org:23000/images/9b04ad226ed455d5d77e4af6c99d2f81.png" group-title="DTT",RSI LA 1 HD
+http://team-tv.co:81/rsi1/index.m3u8
+#EXTINF:-1 tvg-name="RSI LA 2 HD" tvg-logo="http://netflix.oldadventure.org:23000/images/33e3a681ab24f9861554f440e240e55e.png" group-title="DTT",RSI LA 2 HD
+http://team-tv.co:81/rsi2/index.m3u8
 #EXTINF:-1 tvg-logo="https://logowik.com/content/uploads/images/rsi-la-1-hd2708.logowik.com.webp" group-title="DTT",RSI La1
 http://caffe.link:25461/live/Anerroditelji/TGCZeJBZz5Bf/1612.m3u8
 #EXTINF:-1 tvg-logo="https://logowik.com/content/uploads/images/rsi-la-2-hd6677.logowik.com.webp" group-title="DTT",RSI La2

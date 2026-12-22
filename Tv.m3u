@@ -1,6 +1,6 @@
-#EXTM3U url-tvg="https://i.mjh.nz/PlutoTV/it.xml,https://github.com/iptv-org/epg/raw/refs/heads/master/sites/raiplay.it/raiplay.it.channels.xml,https://github.com/iptv-org/epg/raw/refs/heads/master/sites/mediasetinfinity.mediaset.it/mediasetinfinity.mediaset.it.channels.xml"
+#EXTM3U 
 #EXTINF:-1 tvg-id="rai-1" tvg-name="Rai1.it@SD" tvg-chno="1" tvg-logo="https://raw.githubusercontent.com/nicolofajette/Canali/refs/heads/main/logos/rai1.svg" group-title="DTT",Rai 1 FHD
-https://d3k8wzt41aflvx.cloudfront.net/RAI1/Live.m3u8
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_uno/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Rai1.it@SD" tvg-chno="1" tvg-logo="https://raw.githubusercontent.com/nicolofajette/Canali/refs/heads/main/logos/rai1.svg" group-title="DTT",Rai 1
 https://raiuno3-live.akamaized.net/hls/live/2017910/raiuno3/raiuno3/playlist.m3u8
 #EXTINF:-1 tvg-id="Rai2.it@SD" tvg-chno="2" tvg-logo="https://raw.githubusercontent.com/nicolofajette/Canali/refs/heads/main/logos/rai2.svg" group-title="DTT",Rai 2 FHD
@@ -389,6 +389,22 @@ https://cdnbarinas.tvzamora.com/espn6/index.m3u8
 https://cdnbarinas.tvzamora.com/espn7/index.m3u8
 #EXTINF:-1group-title="UEFA" tvg-logo="https://freeshot.live/upload/source/ESPN-logo.png", ESPN Premium
 http://186.33.40.97:8789/play/22
+#EXTINF:-1 tvg-id="beINSports4.qa" tvg-logo="https://i.imgur.com/vwAgJNi.png" group-title="SPORT",beIN Sports 4 [1080p]
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports5.qa" tvg-logo="https://i.imgur.com/2Rha5aY.png" group-title="SPORT",beIN Sports 5 [1080p]
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports6.qa" tvg-logo="https://i.imgur.com/0wBdLYb.png" group-title="SPORT",beIN Sports 6 [1080p]
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports7.qa" tvg-logo="https://i.imgur.com/iODFwZi.png" group-title="SPORT",beIN Sports 7 [1080p]
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports8.qa" tvg-logo="https://i.imgur.com/CaFEyVn.png" group-title="SPORT",beIN Sports 8 [1080p]
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports9.qa" tvg-logo="https://assets.bein.com/mena/sites/3/2023/09/logos-_beINSPORTS9.png" group-title="Qatar",beIN Sports 9 [1080p]
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsNews.qa" tvg-logo="https://i.imgur.com/ZNjQzR5.png" group-title="SPORT",beIN Sports News [1080p]
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsXtra2.qa" tvg-logo="https://i.imgur.com/08Y2CW1.png" group-title="SPORT",beIN Sports Xtra 2 [1080p]
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://tvprofil.com/img/kanali-logo/MAX_Sport_1_BG_logo.png?1766395996" group-title="SERIE A",MAX SPORT 1 HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36x
 http://213.91.179.28:8000/play/a0as

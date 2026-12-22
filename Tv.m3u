@@ -1,6 +1,6 @@
 #EXTM3U url-tvg="https://i.mjh.nz/PlutoTV/it.xml,https://github.com/iptv-org/epg/raw/refs/heads/master/sites/raiplay.it/raiplay.it.channels.xml,https://github.com/iptv-org/epg/raw/refs/heads/master/sites/mediasetinfinity.mediaset.it/mediasetinfinity.mediaset.it.channels.xml"
 #EXTINF:-1 tvg-id="rai-1" tvg-name="Rai1.it@SD" tvg-chno="1" tvg-logo="https://raw.githubusercontent.com/nicolofajette/Canali/refs/heads/main/logos/rai1.svg" group-title="DTT",Rai 1 FHD
-https://d3k8wzt41aflvx.cloudfront.net/RAI1/Live.m3u8
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_uno/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Rai1.it@SD" tvg-chno="1" tvg-logo="https://raw.githubusercontent.com/nicolofajette/Canali/refs/heads/main/logos/rai1.svg" group-title="DTT",Rai 1
 https://raiuno3-live.akamaized.net/hls/live/2017910/raiuno3/raiuno3/playlist.m3u8
 #EXTINF:-1 tvg-id="Rai2.it@SD" tvg-chno="2" tvg-logo="https://raw.githubusercontent.com/nicolofajette/Canali/refs/heads/main/logos/rai2.svg" group-title="DTT",Rai 2 FHD
@@ -17,6 +17,8 @@ https://raitre3-live.akamaized.net/hls/live/2018002/raitre3/raitre3/playlist.m3u
 https://live02-seg.msf.cdn.mediaset.net/live/ch-r4/r4-clr.isml/index.m3u8
 #EXTINF:-1 tvg-name="Canale5.it@SD" tvg-chno="5" tvg-logo="https://i.imgur.com/p6YdiR1.png" tvg-id="C5"  group-title="DTT",Canale 5 
 https://live02-seg.msf.cdn.mediaset.net/live/ch-c5/c5-clr.isml/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Italia_1_logo.svg/500px-Italia_1_logo.svg.png" group-title="FHD",Italia 1 (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/italia-1/index.m3u8
 #EXTINF:-1 tvg-name="Italia1.it@SD" tvg-chno="6" tvg-logo="https://i.imgur.com/oCiOxBG.png" tvg-id="Italia1.it" group-title="DTT",Italia 1 
 https://live02-seg.msf.cdn.mediaset.net/live/ch-i1/i1-clr.isml/index.m3u8
 #EXTINF:-1 tvg-name="La7.it" tvg-chno="7" tvg-logo="https://i.imgur.com/F90mpSa.png" group-title="DTT",La7
@@ -272,6 +274,12 @@ https://jmp2.uk/plu-63a0e33a45264d000850ed7e.m3u8
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5e9f2c05172a0f0007db4786/master.m3u8?appVersion=unknown&deviceDNT=0&deviceId=unknown&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&sid=unknown
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Sky_Uno_2011.svg/960px-Sky_Uno_2011.svg.png" group-title="CINEMA",SKY UNO
 http://caffe.link:25461/live/Anerroditelji/TGCZeJBZz5Bf/1615.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Cinema_Uno_HD_-_Logo_2018.svg/320px-Sky_Cinema_Uno_HD_-_Logo_2018.svg.png" group-title="CINEMA",Sky Cinema UNO (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-cinema-uno/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/GtzBChY.png" group-title="CINEMA",Sky Crime (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-crime/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ofaaIKf.png" group-title="CINEMA",Sky Serie (1080p) [Not 24/7]
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-serie/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Sky_Atlantic_2026.svg/960px-Sky_Atlantic_2026.svg.png" group-title="CINEMA",SKY ATLANTIC HD
 http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/19102/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.kindpng.com/picc/m/543-5435810_sky-action-logo-png-transparent-png.png" group-title="CINEMA",SKY CINEMA ACTION HD
@@ -284,6 +292,12 @@ http://mag.wunderkid.live:80/play/live.php?mac=00:1A:79:D5:4F:97&stream=692098&e
 http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/19096/index.m3u8
 #EXTINF:-1 tvg-logo="https://dm8eklel4s62k.cloudfront.net/images/sky/large/sky_cinema_on_white.png" group-title="CINEMA",SKY CINEMA 
 http://mag.wunderkid.live:80/play/live.php?mac=00:1A:79:D5:4F:97&stream=692101&extension=ts&play_token=B0RyGGVuom
+#EXTINF:-1 tvg-logo="https://i.imgur.com/IK4Hlwt.png" group-title="SERIE",Sky Arte (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-arte/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Sky_Investigation.svg/960px-Sky_Investigation.svg.png" group-title="SERIE",Sky Investigation (1080p) [Not 24/7]
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-investigation/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/bCJZZo6.png" group-title="SERIE",Sky Documentaries (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-documentaries/index.m3u8
 #EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/692028.png" group-title="CINEMA",SKY PRIMAFILA 1 UHD
 http://mag.wunderkid.live:80/play/live.php?mac=00:1A:79:D5:4F:97&stream=692028&extension=ts&play_token=fBDhuxSzZI
 #EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/692027.png" group-title="CINEMA",SKY PRIMAFILA 2 UHD
@@ -302,16 +316,36 @@ http://mag.wunderkid.live:80/play/live.php?mac=00:1A:79:D5:4F:97&stream=692022&e
 http://mag.wunderkid.live:80/play/live.php?mac=00:1A:79:D5:4F:97&stream=692021&extension=ts&play_token=QGeJGjFXT7
 #EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/692020.png" group-title="CINEMA",SKY PRIMAFILA 9 UHD
 http://mag.wunderkid.live:80/play/live.php?mac=00:1A:79:D5:4F:97&stream=692020&extension=ts&play_token=Di7qDhyaby
+#EXTINF:-1 tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="CINEMA",Sky Primafila 1 (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-1/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="CINEMA",Sky Primafila 2 (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-2/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="CINEMA",Sky Primafila 4 (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-4/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="CINEMA",Sky Primafila 5 (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-5/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="CINEMA",Sky Primafila 10 (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-10/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="CINEMA",Sky Primafila 16 (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-16/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="CINEMA",Sky Primafila 18 (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-18/index.m3u8
 #EXTINF:-1 tvg-logo="https://freeshot.live/upload/source/SkySport24-logo.png" group-title="SERIE A",Sky Sport 24 IT
 http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/19107/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Jop3Vip.png" group-title="SERIE A",Zona DAZN (1080p)
+http://edge02.cdn.omxx.net/live/it/it/dazn/dazn-1/index.m3u8
 #EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/daznppv.png" group-title="SERIE A",SKY DAZN 1 UHD
 http://mag.wunderkid.live:80/play/live.php?mac=00:1A:79:D5:4F:97&stream=691242&extension=ts&play_token=yqQI2V00dZ
 #EXTINF:-1 group-title="SERIE A" tvg-logo="https://freeshot.live/upload/source/ZonaDAZN-logo.png",Zona Dazn
 http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/19113/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="Sports",Eurosport 1 Italy (720p)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_it/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="SPORT" tvg-logo=""https://freeshot.live/upload/source/Eurosport_2_logo.png",Eurosport 2
 http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/19116/index.m3u8
 #EXTINF:-1 group-title="SPORT" tvg-logo="https://freeshot.live/upload/source/Sky-sport-tennis.png",Sky Sport Tennis 
 http://mag.wunderkid.live:80/play/live.php?mac=00:1A:79:4D:02:FD&stream=1917705&extension=ts&play_token=hQQkya9ov9
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Sky_Sport_Uno_-_Logo_2020.svg/960px-Sky_Sport_Uno_-_Logo_2020.svg.png" group-title="SERIE A",Sky Sport Uno 
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-uno/index.m3u8
 #EXTINF:-1 tvg-logo="https://guidatv24.it/uploads/logos/sky-sport-uno-1780989289280.png" group-title="SERIE A",Sky Sport Uno
 http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/19137/index.m3u8
 #EXTINF:-1 tvg-chno="463" group-title="SERIE A" tvg-logo="https://guidatv24.it/uploads/logos/sky-sport-calcio-1780989289309.png",Sky Sport Calcio
@@ -320,6 +354,10 @@ http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/19113/index.m3u8
 http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/19113/index.m3u8
 #EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/691275.png" group-title="SERIE A",SKY SPORT ARENA UHD
 http://tpjgkqnu.vexiumis.top/iptv/ZFMBTT94BTSVQMFVDASEV6XS/19128/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/WS3JZ4F.png" group-title="SPORT",Sky Sport Max (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-max/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Sky_Sport_Tennis.svg/960px-Sky_Sport_Tennis.svg.png" group-title="Sports",Sky Sport Tennis (Italy) (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-tennis/index.m3u8
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/31/1/sky-sport-austria-logo-png_seeklogo-315325.png" group-title="COPPE",SKY SPORT AUSTRIA CHL HD
 http://tpjgkqnu.vexiumis.top/iptv/ZFMBTT94BTSVQMFVDASEV6XS/2492/index.m3u8
 #EXTINF:-1 group-title="SERIE A" tvg-logo="https://freeshot.live/upload/source/ESPN-logo.png", ESPN

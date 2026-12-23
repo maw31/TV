@@ -35,7 +35,7 @@ https://live02-seg.msf.cdn.mediaset.net/live/ch-ki/ki-clr.isml/index.m3u8
 https://raicinque3-live.akamaized.net/hls/live/2018007/raicinque3/raicinque3/playlist.m3u8
 #EXTINF:-1,tvg-name="Italiana.it@SD" group-title="Rai",Italiana
 #EXTVLCOPT:http-user-agent=HbbTV/1.7.1
-https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=747011&output=7&forceUserAgent=raiplayappletv
+https://d3k8wzt41aflvx.cloudfront.net/RAIScuola/Live.m3u8
 #EXTINF:-1,tvg-name="RaiMovie.it@SD" tvg-chno="24" tvg-logo="https://i.imgur.com/RKpO8CE.png" tvg-id="RaiMovie.it" group-title="DTT",Rai Movie 
 http://team-tv.co:81/raimovie/index.m3u8
 #EXTINF:-1,tvg-name="RaiPremium.it@SD" tvg-chno="25" tvg-logo="https://i.imgur.com/RKI4nFy.png" tvg-id="RaiPremium.it" group-title="DTT",Rai Premium 
@@ -354,6 +354,8 @@ http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-5/index.m3u8
 http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-10/index.m3u8
 #EXTINF:-1,tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="SKY",Sky Primafila 16 (1080p)
 http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-16/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="Movies",Sky Primafila 18 (1080p)
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-18/index.m3u8
 #EXTINF:-1,tvg-logo="http://picons.cmshulk.com/picons/692028.png" group-title="SKY",SKY PRIMAFILA 1 UHD
 http://mag.wunderkid.live:80/play/live.php?mac=00:1A:79:D5:4F:97&stream=692028&extension=ts&play_token=fBDhuxSzZI
 #EXTINF:-1,tvg-logo="http://picons.cmshulk.com/picons/692027.png" group-title="SKY",SKY PRIMAFILA 2 UHD

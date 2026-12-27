@@ -1,4 +1,4 @@
-#EXTM3U 
+#EXTM3U  url-tvg="https://epg.lat/files/it.xml.gz"
 #EXTINF:-1,tvg-id="rai-1" tvg-name="Rai1.it@SD" tvg-chno="1" tvg-logo="https://raw.githubusercontent.com/nicolofajette/Canali/refs/heads/main/logos/rai1.svg" group-title="DTT",Rai 1 FHD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_uno/live.livx/playlist.m3u8
 #EXTINF:-1,tvg-id="Rai1.it@SD" tvg-chno="1" tvg-logo="https://raw.githubusercontent.com/nicolofajette/Canali/refs/heads/main/logos/rai1.svg" group-title="DTT",Rai 1

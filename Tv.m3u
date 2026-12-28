@@ -270,8 +270,6 @@ https://hlslive-web-gcdn-skycdn-it.akamaized.net/TACT/11222/skysportweb/master.m
 https://jmp2.uk/plu-63a0e33a45264d000850ed7e.m3u8
 #EXTINF:-1,tvg-id="CBDSportsHQ.us" tvg-chno="403" tvg-logo="https://raw.githubusercontent.com/nicolofajette/Canali/refs/heads/main/logos/cbssportshq.webp" group-title="SPORT",CBS Sports HQ
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5e9f2c05172a0f0007db4786/master.m3u8?appVersion=unknown&deviceDNT=0&deviceId=unknown&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&sid=unknown
-#EXTINF:-1,tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Sky_Uno_2011.svg/960px-Sky_Uno_2011.svg.png" group-title=SKY,SKY UNO
-http://caffe.link:25461/live/Anerroditelji/TGCZeJBZz5Bf/1615.m3u8
 #EXTINF:-1,tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Sky_Uno_2011.svg/960px-Sky_Uno_2011.svg.png" group-title=SKY,SKY UNO+
 http://66.163.116.47:80/stream/148/index.m3u8
 #EXTINF:-1,tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Sky_Uno_2011.svg/960px-Sky_Uno_2011.svg.png" group-title=SKY,SKY UNO
@@ -300,6 +298,8 @@ http://66.163.116.47:80/stream/055/index.m3u8
 http://66.163.116.47:80/stream/073/index.m3u8
 #EXTINF:-1,tvg-logo="https://i.imgur.com/bCJZZo6.png" group-title="SKY",SKY HISTORY (1080p)
 http://66.163.116.47:80/stream/052/index.m3u8
+#EXTINF:-1,tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Sky_Cinema_Uno_-_Logo_2020.svg/960px-Sky_Cinema_Uno_-_Logo_2020.svg.png" group-title="SKY",Sky Cinema UNO
+http://caffe.link:25461/live/Anerroditelji/TGCZeJBZz5Bf/1615.m3u8
 #EXTINF:-1,tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Sky_Cinema_Uno_-_Logo_2020.svg/960px-Sky_Cinema_Uno_-_Logo_2020.svg.png" group-title="SKY",Sky Cinema UNO
 http://edge01.cdn.omxx.net/live/it/it/unit/sky-cinema-uno/index.m3u8
 #EXTINF:-1,tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Sky_Cinema_Uno_-_Logo_2020.svg/960px-Sky_Cinema_Uno_-_Logo_2020.svg.png" group-title="SKY",Sky Cinema UNO

@@ -348,31 +348,31 @@ http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-1/index.m3u8
 http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-2/index.m3u8
 #EXTINF:-1,group-title=SKY tvg-logo="https://i.imgur.com/tSH7Jo8.png",Sky Primafila 4 (1080p)
 http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-4/index.m3u8
-#EXTINF:-1,tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="Movies",Sky Primafila 5 (1080p)
+#EXTINF:-1,group-title=SKY tvg-logo="https://i.imgur.com/tSH7Jo8.png",Sky Primafila 5 (1080p)
 http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-5/index.m3u8
-#EXTINF:-1,tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="SKY",Sky Primafila 10 (1080p)
+#EXTINF:-1,group-title=SKY tvg-logo="https://i.imgur.com/tSH7Jo8.png",Sky Primafila 10 (1080p)
 http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-10/index.m3u8
-#EXTINF:-1,tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="SKY",Sky Primafila 16 (1080p)
+#EXTINF:-1,group-title=SKY tvg-logo="https://i.imgur.com/tSH7Jo8.png",Sky Primafila 16 (1080p)
 http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-16/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="Movies",Sky Primafila 18 (1080p)
+#EXTINF:-1 group-title=SKY tvg-logo="https://i.imgur.com/tSH7Jo8.png",Sky Primafila 18 (1080p)
 http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-18/index.m3u8
-#EXTINF:-1,tvg-logo="http://picons.cmshulk.com/picons/692028.png" group-title="SKY",SKY PRIMAFILA 1 UHD
+#EXTINF:-1,group-title=SKY tvg-logo="http://picons.cmshulk.com/picons/692028.png",SKY PRIMAFILA 1 UHD
 http://mag.wunderkid.live:80/play/live.php?mac=00:1A:79:D5:4F:97&stream=692028&extension=ts&play_token=fBDhuxSzZI
-#EXTINF:-1,tvg-logo="http://picons.cmshulk.com/picons/692027.png" group-title="SKY",SKY PRIMAFILA 2 UHD
+#EXTINF:-1,group-title=SKY tvg-logo="http://picons.cmshulk.com/picons/692027.png",SKY PRIMAFILA 2 UHD
 http://mag.wunderkid.live:80/play/live.php?mac=00:1A:79:D5:4F:97&stream=692027&extension=ts&play_token=D4CFdt7FcY
-#EXTINF:-1,tvg-logo="http://picons.cmshulk.com/picons/692026.png" group-title="SKY",SKY PRIMAFILA 3 UHD
+#EXTINF:-1,group-title=SKY tvg-logo="http://picons.cmshulk.com/picons/692026.png",SKY PRIMAFILA 3 UHD
 http://mag.wunderkid.live:80/play/live.php?mac=00:1A:79:D5:4F:97&stream=692026&extension=ts&play_token=WIvOJL2IlK
-#EXTINF:-1,tvg-logo="http://picons.cmshulk.com/picons/692025.png" group-title="SKY",SKY PRIMAFILA 4 UHD
+#EXTINF:-1,group-title=SKY tvg-logo="http://picons.cmshulk.com/picons/692025.png",SKY PRIMAFILA 4 UHD
 http://mag.wunderkid.live:80/play/live.php?mac=00:1A:79:D5:4F:97&stream=692025&extension=ts&play_token=9eFPZZZC17
-#EXTINF:-1,tvg-logo="http://picons.cmshulk.com/picons/692024.png" group-title="SKY",SKY PRIMAFILA 5 UHD
+#EXTINF:-1,group-title=SKY tvg-logo="http://picons.cmshulk.com/picons/692024.png",SKY PRIMAFILA 5 UHD
 http://mag.wunderkid.live:80/play/live.php?mac=00:1A:79:D5:4F:97&stream=692024&extension=ts&play_token=E7rUCOWGI2
-#EXTINF:-1,tvg-logo="http://picons.cmshulk.com/picons/692023.png" group-title="SKY",SKY PRIMAFILA 6 UHD
+#EXTINF:-1,group-title=SKY tvg-logo="http://picons.cmshulk.com/picons/692023.png",SKY PRIMAFILA 6 UHD
 http://mag.wunderkid.live:80/play/live.php?mac=00:1A:79:D5:4F:97&stream=692023&extension=ts&play_token=TxZLBVo9Yn
-#EXTINF:-1,tvg-logo="http://picons.cmshulk.com/picons/692022.png" group-title="SKY",SKY PRIMAFILA 7 UHD
+#EXTINF:-1,group-title=SKY tvg-logo="http://picons.cmshulk.com/picons/692022.png",SKY PRIMAFILA 7 UHD
 http://mag.wunderkid.live:80/play/live.php?mac=00:1A:79:D5:4F:97&stream=692022&extension=ts&play_token=QvrkcymlMe
-#EXTINF:-1,tvg-logo="http://picons.cmshulk.com/picons/692021.png" group-title="SKY",SKY PRIMAFILA 8 UHD
+#EXTINF:-1,group-title=SKY tvg-logo="http://picons.cmshulk.com/picons/692021.png",SKY PRIMAFILA 8 UHD
 http://mag.wunderkid.live:80/play/live.php?mac=00:1A:79:D5:4F:97&stream=692021&extension=ts&play_token=QGeJGjFXT7
-#EXTINF:-1,tvg-logo="http://picons.cmshulk.com/picons/692020.png" group-title="SKY",SKY PRIMAFILA 9 UHD
+#EXTINF:-1,group-title=SKY tvg-logo="http://picons.cmshulk.com/picons/692020.png",SKY PRIMAFILA 9 UHD
 http://mag.wunderkid.live:80/play/live.php?mac=00:1A:79:D5:4F:97&stream=692020&extension=ts&play_token=Di7qDhyaby
 #EXTINF:-1,tvg-logo="https://freeshot.live/upload/source/SkySport24-logo.png" group-title="SERIE A",Sky Sport 24 IT
 http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/19107/index.m3u8
